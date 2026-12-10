@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+.env
+node_modules/
+dist/
+*.db.bak
+e2e/output/
+# Personal study notes, kept on this computer only
+docs/LEARNING_GUIDE.md
+docs/INTERVIEW_GUIDE.md
+docs/PROGRESS.md
