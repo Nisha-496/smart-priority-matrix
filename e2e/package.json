@@ -1,0 +1,6 @@
+{
+  "name": "e2e",
+  "private": true,
+  "scripts": { "test": "node run.mjs", "test:ai": "node ai.mjs", "demo": "node demo.mjs" },
+  "devDependencies": { "playwright-core": "^1.0.0" }
+}
