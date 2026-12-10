@@ -1,0 +1,12 @@
+# Render.com blueprint. Check the current free plan terms before using it.
+services:
+  - type: web
+    name: smart-priority-matrix
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false # paste your PostgreSQL connection string in the dashboard
